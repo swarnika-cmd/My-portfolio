@@ -70,10 +70,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // User's uploaded custom project images sequence
     const projectImages = [
-      "/images/hero/img2.jpg",
-      "/images/hero/img5.png",
-      "/images/hero/img3.jpg",
-      "/images/hero/img8.jpg"
+      "/images/projects/http-server-square.webp",
+      "/images/projects/search-typeahead-square.webp",
+      "/images/projects/shieldwall-square.webp",
+      "/images/projects/askmydoc-square.webp"
     ];
 
     const imagesContainer = document.querySelector(".featured-images");
